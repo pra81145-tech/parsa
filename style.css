@@ -1,0 +1,134 @@
+/* عمومی */
+body {
+    margin: 0;
+    font-family: sans-serif;
+    direction: rtl;
+    background: #f9f9f9;
+    color: #333;
+    line-height: 1.6;
+  }
+  
+  /* هدر */
+  .header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #222;
+    color: #fff;
+    padding: 15px 20px;
+  }
+  
+  .logo {
+    margin: 0;
+  }
+  
+  .menu a {
+    color: #fff;
+    margin: 0 10px;
+    text-decoration: none;
+  }
+  .menu a:hover {
+    text-decoration: underline;
+  }
+  
+  /* اسلایدر */
+  .slider {
+    overflow: hidden;
+    background: #fff;
+    margin: 20px 0;
+  }
+  .slide-track {
+    display: flex;
+    width: calc(250px * 10);
+    animation: scroll 20s linear infinite;
+  }
+  .slide-track img {
+    width: 250px;
+    height: 300px;
+    object-fit: cover;
+    margin: 10px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  }
+  @keyframes scroll {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-50%); }
+  }
+  
+  /* محصولات */
+  .products {
+    text-align: center;
+    padding: 40px 20px;
+  }
+  .product-box {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+  .product {
+    background: #fff;
+    padding: 15px;
+    border-radius: 10px;
+    width: 200px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  }
+  .product img {
+    width: 100%;
+    border-radius: 10px;
+  }
+  
+  /* فرم نظرات */
+  .footer {
+    background: #222;
+    color: #fff;
+    text-align: center;
+    padding: 30px 20px;
+  }
+  .form {
+    display: flex;
+    flex-direction: column;
+    max-width: 400px;
+    margin: auto;
+  }
+  .form input, .form textarea {
+    padding: 10px;
+    margin: 10px 0;
+    border: none;
+    border-radius: 8px;
+ /* دکمه خرید */
+.product {
+    display: inline-block;
+    margin-top: 10px;
+    background: #ff6600;
+    color: #fff;
+    padding: 8px 15px;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: background 0.3s;
+    font-weight: bold;
+  }
+  
+  .buy-btn:hover {
+    background: #e65c00;
+  }
+}
+
+  .form button {
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    background: #ff6600;
+    color: #fff;
+    cursor: pointer;
+  }
+  .form button:hover {
+    background: #e65c00;
+  }
+  .copy {
+    margin-top: 20px;
+    font-size: 14px;
+  }
+  h4{
+    text-align: center;
+  }
